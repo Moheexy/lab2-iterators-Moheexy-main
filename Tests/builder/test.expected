@@ -1,0 +1,14 @@
+
+> Task :compileJava
+
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :jar
+
+BUILD SUCCESSFUL in 981ms
+2 actionable tasks: 2 executed
+
+--- end of output ---
+--- std error ---
+Note: /home/zeil/net/zeil/courses/cs361/sum24/Assts/lab2-iterators/build/goldGrading/grades/stage/Gold/src/main/java/edu/odu/cs/cs361/CountedThings.java uses unchecked or unsafe operations.
+Note: Recompile with -Xlint:unchecked for details.
